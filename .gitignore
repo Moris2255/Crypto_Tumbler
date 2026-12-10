@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# Laufzeit-Daten (Session-JSONs enthalten key_source im Klartext!)
+sessions/
+
+# SimChain-Temp-Dateien (atomic write)
+*.tmp
